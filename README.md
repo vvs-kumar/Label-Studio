@@ -1,6 +1,6 @@
 # Label Studio v0.3.1
 
-**Author:** Santhosh Kumar V V (**VVS Innovations**) — *Modified by Santhosh*  
+**Author:** Santhosh Kumar V V (**VVS Innovations**)
 **Platform:** Windows (64-bit `x64` & 32-bit `x86` native Rust binaries)  
 **License:** MIT  
 **Network / Privacy:** **100% offline** — zero outbound internet calls, zero telemetry, zero external runtime dependencies.
