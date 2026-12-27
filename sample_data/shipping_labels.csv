@@ -1,0 +1,6 @@
+OrderNo,TrackingNo,Carrier,Service,ShipFromName,ShipFromAddr,ShipToName,ShipToCompany,ShipToAddr,ShipToCityStateZip,WeightKg,PackageNo,TotalPackages,RoutingCode,PONumber
+ORD-88401,1Z999AA10123456784,FASTEX,EXPRESS OVERNIGHT,OpenTender Fulfillment,"450 Industrial Pkwy, Austin TX 78701",Elena Rostova,Nova Robotics Inc,"1280 Innovation Blvd Ste 400","San Jose, CA 95134",4.2,1,2,CA-SJC-04,PO-2026-7712
+ORD-88402,1Z999AA10987654321,FASTEX,GROUND 2-DAY,OpenTender Fulfillment,"450 Industrial Pkwy, Austin TX 78701",Marcus Vance,Vance Engineering,"782 Harbor View Dr","Seattle, WA 98101",11.8,1,1,WA-SEA-11,PO-2026-7715
+ORD-88403,1Z999AA10456123789,GLOBALAIR,PRIORITY FREIGHT,OpenTender Fulfillment,"450 Industrial Pkwy, Austin TX 78701",Priya Nair,Precision Optics Ltd,"19 Tech Park Rd","Boston, MA 02116",2.5,1,3,MA-BOS-02,PO-2026-7720
+ORD-88404,1Z999AA10741852963,FASTEX,STANDARD GROUND,OpenTender Fulfillment,"450 Industrial Pkwy, Austin TX 78701",Kenji Takahashi,Kuroda Automation,"510 Lakefront Ave","Chicago, IL 60601",8.0,1,1,IL-CHI-09,PO-2026-7729
+ORD-88405,1Z999AA10369258147,GLOBALAIR,NEXT DAY AIR,OpenTender Fulfillment,"450 Industrial Pkwy, Austin TX 78701",Sofia Martinez,Solstice Medical,"3401 Wellness Way","Denver, CO 80202",1.3,1,1,CO-DEN-06,PO-2026-7733

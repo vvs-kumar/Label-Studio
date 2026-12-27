@@ -1,0 +1,11 @@
+SKU,ProductName,Category,Price,Currency,Unit,BatchNo,MfgDate,ExpiryDate,Supplier,WarehouseBin,BarcodeEAN13,QRPayload,Copies
+OT-1001,Industrial Servo Motor 750W,Motion Control,249.99,USD,EA,B2612-A1,2026-12-01,2029-12-01,Apex Automation,A-01-04,5901234123457,https://opentender.org/item/OT-1001,2
+OT-1002,Stainless Pressure Valve 1/2in,Hydraulics,42.50,USD,EA,B2612-A2,2026-12-02,2031-12-02,FlowTech Corp,B-03-11,4006381333931,https://opentender.org/item/OT-1002,1
+OT-1003,Optical Barcode Scanner Pro,Peripherals,129.00,USD,EA,B2612-B1,2026-12-03,2028-12-03,ScanWave Labs,C-02-07,9780201379624,https://opentender.org/item/OT-1003,3
+OT-1004,Thermal Transfer Ribbon 110x300m,Consumables,18.75,USD,RL,B2612-B5,2026-12-04,2028-06-04,PrintCore Ind,D-04-02,012345678905,https://opentender.org/item/OT-1004,2
+OT-1005,4x6 Thermal Shipping Labels (500ct),Consumables,14.95,USD,BX,B2612-C3,2026-12-05,2030-12-05,PrintCore Ind,D-04-09,8901030895559,https://opentender.org/item/OT-1005,1
+OT-1006,CNC Carbide End Mill 10mm 4FL,Tooling,36.20,USD,EA,B2612-D1,2026-12-06,2035-12-06,Vektor Tools,E-01-12,5012345678900,https://opentender.org/item/OT-1006,4
+OT-1007,DIN Rail Power Supply 24V 10A,Electrical,68.40,USD,EA,B2612-D4,2026-12-07,2030-12-07,VoltEdge Systems,F-02-05,4902778913833,https://opentender.org/item/OT-1007,1
+OT-1008,Linear Ball Bearing LM12UU,Mechanical,9.80,USD,PK,B2612-E2,2026-12-08,2036-12-08,Precision Motion,A-04-08,7351353700018,https://opentender.org/item/OT-1008,5
+OT-1009,IP67 Waterproof Enclosure 200x150,Electrical,31.50,USD,EA,B2612-F1,2026-12-09,2036-12-09,ShieldBox Mfg,F-05-01,8712345678906,https://opentender.org/item/OT-1009,2
+OT-1010,Pneumatic Quick Coupler 8mm,Pneumatics,6.40,USD,EA,B2612-G2,2026-12-10,2032-12-10,AirLine Supply,B-01-15,9312345678907,https://opentender.org/item/OT-1010,3

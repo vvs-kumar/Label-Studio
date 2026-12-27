@@ -1,0 +1,14 @@
+# Build outputs & packaged binaries
+/target/
+/dist/
+/portable/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.log
+.vscode/
+.idea/
