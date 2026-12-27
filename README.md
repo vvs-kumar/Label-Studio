@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Fast, Offline-First Windows Label Designer &amp; Industrial Barcode Printing Studio in Pure Rust</strong><br/>
-  Author: <strong>Santhosh Kumar V V</strong> (<strong>VVS Innovations</strong>) — <em>Modified by Santhosh</em><br/>
+  Author: <strong>Santhosh Kumar V V</strong> (<strong>VVS Innovations</strong>) — <br/>
   <a href="https://github.com/vvs-kumar/Label-Studio">GitHub</a> &bull;
   MIT License &bull;
   Windows x64 &amp; x86 &bull;
@@ -105,7 +105,6 @@ cargo test
 ## Credits
 
 - **Author:** Santhosh Kumar V V (**VVS Innovations**)
-- **Modified by:** Santhosh
 
 ## License
 
